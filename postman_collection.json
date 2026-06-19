@@ -1,0 +1,630 @@
+{
+  "info": {
+    "name": "ADV MONGO AGG API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Create Product",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Sample Product\",\n  \"category\": \"Sports\",\n  \"brand\": \"Nike\",\n  \"price\": 550,\n  \"quantity\": 10,\n  \"rating\": 4.5,\n  \"city\": \"Surat\",\n  \"stock\": true\n}"
+        },
+        "url": {
+          "raw": "http://localhost:5000/api/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            ""
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Products",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            ""
+          ]
+        }
+      }
+    },
+    {
+      "name": "Count Products",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/count",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "count"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Price GT 500",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/priceGT500",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "priceGT500"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Price LT 1000",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/priceLT1000",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "priceLT1000"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Category Sports",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/categorySports",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "categorySports"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Rating GT 4",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/ratingGT4",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "ratingGT4"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Total Products Count",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/TotalProductsCount",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "TotalProductsCount"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Show Name And Price",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/showNameAndprice",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "showNameAndprice"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Sort Price ASC",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/sortPriceASC",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "sortPriceASC"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Sort Price DES",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/sortPriceDES",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "sortPriceDES"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Limit 10 Product",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/Limit10Product",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "Limit10Product"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Skip 20 Product",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/Skip20Product",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "Skip20Product"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Product In Surat",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/ProductinSurat",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "ProductinSurat"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Stock Is True",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/stockisTrue",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "stockisTrue"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Price Between 1000 To 5000",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/priceBetween1000To5000",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "priceBetween1000To5000"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Brand Nike",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/BrandNike",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "BrandNike"
+          ]
+        }
+      }
+    },
+    {
+      "name": "AVG Price",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/AVGprice",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "AVGprice"
+          ]
+        }
+      }
+    },
+    {
+      "name": "MAX Price",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/MAXprice",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "MAXprice"
+          ]
+        }
+      }
+    },
+    {
+      "name": "MIN Price",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/MINprice",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "MINprice"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Total Stock Qty",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/TotalStockQty",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "TotalStockQty"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Product Count Wise Category",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/productCountwisecategory",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "productCountwisecategory"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Product Count Wise City",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/productCountwisecity",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "productCountwisecity"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Product AVG Wise Category",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/productAVGwisecategory",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "productAVGwisecategory"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Total Sales Amount By Category",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/Totalsalesamountbycategory",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "Totalsalesamountbycategory"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Highest Price Product Per Category",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/Highestpriceproductpercategory",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "Highestpriceproductpercategory"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Lowest Price Product Per Category",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/Lowestpriceproductpercategory",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "Lowestpriceproductpercategory"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Top 5 Expensive Products",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/Top5expensiveproducts",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "Top5expensiveproducts"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Top 5 Cheapest Products",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/Top5cheapestproducts",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "Top5cheapestproducts"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Count Products With Stock True",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/Countproductswithstocktrue",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "Countproductswithstocktrue"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Count Products With Stock False",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/Countproductswithstockfalse",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "Countproductswithstockfalse"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Average Price By City",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/Averagepricebycity",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "Averagepricebycity"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Total Quantity By City",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/Totalquantitybycity",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "Totalquantitybycity"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Find Duplicate Sellers With Products",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "http://localhost:5000/api/findDuplicateSellersWithProducts",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "findDuplicateSellersWithProducts"
+          ]
+        }
+      }
+    }
+  ]
+}
